@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[locale]","\u002F[locale]\u002Faccomplishments","\u002F[locale]\u002Fconnection-lost","\u002F[locale]\u002Ffriends","\u002F[locale]\u002Fgtaplus","\u002F[locale]\u002Fsettings","\u002F[locale]\u002Fsigned-out","\u002F[locale]\u002Fstore"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
